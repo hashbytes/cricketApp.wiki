@@ -1,7 +1,5 @@
 Welcome to the cricketApp wiki!
 
-Git resources 
-
 * **Git Resources** 
    * http://git-scm.com/book/en/Getting-Started (huge, but can be a very helpful resource) 
    * https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf (Git cheat sheet)
